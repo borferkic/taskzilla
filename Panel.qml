@@ -3,6 +3,7 @@ import QtQuick
 import QtQuick.Controls as QQC
 import Quickshell
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "Model.js" as Model
 import "components"
@@ -481,7 +482,7 @@ Panel {
             visible: root.errorText !== "" || root.actionError !== ""
             textFormat: Text.PlainText
             text: root.errorText || root.actionError
-            color: Color.urgent
+            color: Commons.Color.urgent
             font.family: root.bar.fontFamily
             font.pixelSize: Style.font.caption
             wrapMode: Text.Wrap

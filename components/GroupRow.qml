@@ -1,6 +1,7 @@
 import QtQuick
 import Quickshell
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "../Model.js" as Model
 
@@ -94,7 +95,7 @@ CursorSurface {
           text: row.status === "terminating" ? row.l10n.t("status.terminating")
               : row.status === "stuck" ? row.l10n.t("status.stuck")
               : Model.mainValue(row.group, row.sort, row.l10n)
-          color: row.status === "stuck" ? Color.urgent : row.bar.foreground
+          color: row.status === "stuck" ? Commons.Color.urgent : row.bar.foreground
           font.family: row.bar.fontFamily
           font.pixelSize: Style.font.body
           font.features: { "tnum": 1 }

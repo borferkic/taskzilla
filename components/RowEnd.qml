@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // The right end of a row: its second value, or the close button while it is selected.
@@ -31,7 +32,7 @@ Item {
     visible: root.closable
     text: root.closeText
     bordered: true
-    foreground: Color.urgent
+    foreground: Commons.Color.urgent
     fontFamily: root.bar.fontFamily
     fontSize: Style.font.bodySmall
     horizontalPadding: Style.space(8)

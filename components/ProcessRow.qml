@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "../Model.js" as Model
 
@@ -61,7 +62,7 @@ CursorSurface {
         text: row.status === "terminating" ? row.l10n.t("status.terminating")
             : row.status === "stuck" ? row.l10n.t("status.stuck")
             : Model.processCaption(row.entry.proc)
-        color: row.status === "stuck" ? Color.urgent : Qt.darker(row.bar.foreground, 1.4)
+        color: row.status === "stuck" ? Commons.Color.urgent : Qt.darker(row.bar.foreground, 1.4)
         font.family: row.bar.fontFamily
         font.pixelSize: Style.font.caption
         elide: Text.ElideRight
