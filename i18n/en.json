@@ -1,0 +1,39 @@
+{
+  "title": "TASKZILLA",
+  "tooltip": "Taskzilla",
+  "subtitle": {
+    "one": "%1 program open",
+    "other": "%1 programs open"
+  },
+  "total.memory": "MEMORY",
+  "total.memory.of": "of %1",
+  "total.cpu": "PROCESSOR",
+  "search.placeholder": "Search programs",
+  "section.system": "System",
+  "services": {
+    "one": "%1 service",
+    "other": "%1 services"
+  },
+  "sort.memory": "Memory",
+  "sort.cpu": "CPU",
+  "processes": {
+    "one": "%1 process",
+    "other": "%1 processes"
+  },
+  "status.terminating": "Closing…",
+  "status.stuck": "Not responding",
+  "action.terminate": "Close",
+  "action.kill": "Force",
+  "action.cancel": "Cancel",
+  "empty.loading": "Loading…",
+  "empty.nothing": "Nothing matches “%1”",
+  "error.busy": "Wait: another program is still closing",
+  "error.python": "Could not run python3",
+  "error.list": "Could not read the list of programs",
+  "error.close": "Could not close it",
+  "confirm.terminate.process": "Close %1 (PID %2)?",
+  "confirm.kill.process": "Force %1 (PID %2) to close? It will not get a chance to save.",
+  "confirm.terminate.program": "Close %1? (%2)",
+  "confirm.kill.program": "Force %1 to close? (%2) It will not get a chance to save.",
+  "confirm.service": "This is a session service: the desktop may stop working."
+}

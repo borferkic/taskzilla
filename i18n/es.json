@@ -1,0 +1,39 @@
+{
+  "title": "TASKZILLA",
+  "tooltip": "Taskzilla",
+  "subtitle": {
+    "one": "%1 programa abierto",
+    "other": "%1 programas abiertos"
+  },
+  "total.memory": "MEMORIA",
+  "total.memory.of": "de %1",
+  "total.cpu": "PROCESADOR",
+  "search.placeholder": "Buscar programa",
+  "section.system": "Sistema",
+  "services": {
+    "one": "%1 servicio",
+    "other": "%1 servicios"
+  },
+  "sort.memory": "Memoria",
+  "sort.cpu": "CPU",
+  "processes": {
+    "one": "%1 proceso",
+    "other": "%1 procesos"
+  },
+  "status.terminating": "Cerrando…",
+  "status.stuck": "No responde",
+  "action.terminate": "Cerrar",
+  "action.kill": "Forzar",
+  "action.cancel": "Cancelar",
+  "empty.loading": "Cargando…",
+  "empty.nothing": "Nada coincide con “%1”",
+  "error.busy": "Espera: aún se está cerrando otro programa",
+  "error.python": "No se pudo ejecutar python3",
+  "error.list": "No se pudo leer la lista de programas",
+  "error.close": "No se pudo cerrar",
+  "confirm.terminate.process": "¿Cerrar %1 (PID %2)?",
+  "confirm.kill.process": "¿Forzar el cierre de %1 (PID %2)? No podrá guardar nada.",
+  "confirm.terminate.program": "¿Cerrar %1? (%2)",
+  "confirm.kill.program": "¿Forzar el cierre de %1? (%2) No podrá guardar nada.",
+  "confirm.service": "Es un servicio de la sesión: el escritorio puede dejar de funcionar."
+}
